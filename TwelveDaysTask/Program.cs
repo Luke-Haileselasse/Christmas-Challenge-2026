@@ -25,7 +25,13 @@ namespace TwelveDaysTask
             //Create a scoring system so that if the person guesses all right first time, they get a perfect score, but it penalises them each time they get a guess wrong
             //Adapt your program so that the user has a choice at the start of which task they would like to do
 
+            Console.WriteLine("What day of Christmas is it?");
+            int DayofChristmas = Convert.ToInt32(Console.ReadLine());
+            for (int i = 0; i != day; i++)
 
+            {
+
+            }
         }
     }
 }
